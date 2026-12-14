@@ -1,5 +1,4 @@
 // env-check.js
-// Verifies that the development environment is set up correctly.
 
 const os = require("os");
 const { execSync } = require("child_process");
