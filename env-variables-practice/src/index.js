@@ -1,4 +1,4 @@
-// index.js - runs every part of the project in order.
+// index.js 
 const { execSync } = require("child_process");
 const path = require("path");
 
