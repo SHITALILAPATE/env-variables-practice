@@ -1,0 +1,13 @@
+{
+  "name": "env-variables-practice",
+  "version": "1.0.0",
+  "description": "Practice task: environment setup and variables in JavaScript (Node.js)",
+  "main": "src/index.js",
+  "scripts": {
+    "start": "node src/index.js",
+    "check": "node src/env-check.js",
+    "variables": "node src/variables.js",
+    "card": "node src/profile-card.js"
+  },
+  "license": "MIT"
+}
